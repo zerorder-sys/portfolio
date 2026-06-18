@@ -1,0 +1,19 @@
+.next/
+node_modules/
+**/node_modules/
+/.pnp
+.pnp.*
+
+# Logs
+*.log
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment files
+.env*.local
+
+# Deployment
+.vercel/
+.netlify/

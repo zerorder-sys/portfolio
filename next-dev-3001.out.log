@@ -1,0 +1,17 @@
+
+> zerorder-portfolio@0.1.0 dev
+> next dev -p 3001
+
+  ▲ Next.js 15.0.0
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ✓ Ready in 2.5s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.4s (1279 modules)
+ GET / 200 in 4871ms
+ ✓ Compiled in 692ms (635 modules)
+ GET / 200 in 33ms
+ GET / 200 in 60ms
+ GET / 200 in 85ms
+[?25h
